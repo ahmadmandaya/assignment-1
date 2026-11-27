@@ -1,0 +1,21 @@
+{
+  "name": "day4-1",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev1": "bun run src/task-01.ts",
+    "dev2": "bun run src/task-02.ts",
+    "dev3": "bun run src/task-03.ts",
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^8.8.1"
+  }
+}
